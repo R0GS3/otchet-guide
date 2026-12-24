@@ -41,14 +41,5 @@ python otchet.py example/otchet.md && python otchet.py check example/otchet.docx
 пробелы. Логика текста, читаемость схем и разрывы таблиц — остаются человеку:
 чек-лист в гайде, раздел 21.
 
-## Как забрать отдельно
-
-Скопировать эту папку в свой репозиторий и работать в ней:
-
-```bash
-git clone https://github.com/R0GS3/AMOKS.git
-cp -r AMOKS/diploma/report-guide ~/otchet-guide
-```
-
 Нужны только `otchet-po-gost-7.32-2017.md` и `otchet.py`; `example/` — для
 самопроверки.
